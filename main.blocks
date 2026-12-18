@@ -1,4 +1,4 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="hL:|P|!.?.hstCPiZIYv" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="7dhK^Hp:cXgfio]h#t;~"><field name="LEDS">`
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="~1h/MjVH_zCMx6SNAnY+">Концовка 50/50</variable></variables><block type="device_button_event" id="hL:|P|!.?.hstCPiZIYv" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="7dhK^Hp:cXgfio]h#t;~"><field name="LEDS">`
         . . # . . 
         . # # . . 
         . . # . . 
@@ -46,4 +46,40 @@
         . # # # . 
         . # # # . 
         . # # # .
-        `</field></block></next></block></next></block></next></block></next></block></statement></block></xml>
+        `</field></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="(4p|]D?,;E%@]mrI;oT`" x="0" y="2218"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="variables_set" id="gbsF?~`pM1|`O=Z/#+{8"><field name="VAR" id="~1h/MjVH_zCMx6SNAnY+">Концовка 50/50</field><value name="VALUE"><shadow type="math_number" id="BRDy.EEU^K[XM`*@Viyn" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="device_random" id="D]P,u]3BOoQesIu{aeID"><value name="min"><shadow type="math_number" id="ZBYtIGbVPK-z0=9Xef]1"><field name="NUM">1</field></shadow></value><value name="limit"><shadow type="math_number" id="A`dhf`XU~D=rPRZzo#Y?"><field name="NUM">2</field></shadow></value></block></value><next><block type="controls_if" id="kA%3m@YGe[J]ph)|Ghhq"><mutation else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="p=X]*@:vnRcMPW2g_/w%"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="Xp`%dL;dTZ0wQ+7*Y$Kl"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="57pO.Y]4AXeFTsh{)FnI"><field name="NUM">0</field></shadow><block type="variables_get" id="h,:wqh^I1S*.e7OC0IP-"><field name="VAR" id="~1h/MjVH_zCMx6SNAnY+">Концовка 50/50</field></block></value><value name="B"><shadow type="math_number" id="7A0;cNl9OM9P;7U:KpoS"><field name="NUM">1</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="Ki8]iTO7-}wz`2u1,_7E"><field name="LEDS">`
+        . . # . . 
+        . . # . . 
+        . # # # . 
+        . # # # . 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="lk+c-J4,)tL_f#Qbm}9;"><field name="LEDS">`
+        . . . . . 
+        . . . . # 
+        . . . # . 
+        # . # . . 
+        . # . . .
+        `</field><next><block type="device_show_leds" id="}7=MWV.6?!]X{:VJtwIL"><field name="LEDS">`
+        . . # . . 
+        . . # . . 
+        . # # # . 
+        . # # # . 
+        . # # # .
+        `</field></block></next></block></next></block></statement><statement name="ELSE"><block type="device_show_leds" id="@E91J~H/H/+Qk;qmQa5Z"><field name="LEDS">`
+        . . # . . 
+        . . # . . 
+        . # # # . 
+        . # # # . 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="]TjQR=1Von[$eq|vO:)I"><field name="LEDS">`
+        # . . . # 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        # . . . #
+        `</field><next><block type="device_show_leds" id="mqwx_5ktt|BWcf5%qB_h"><field name="LEDS">`
+        # . # . # 
+        # . # . # 
+        . # . # . 
+        # # # # # 
+        # . # . #
+        `</field></block></next></block></next></block></statement></block></next></block></statement></block></xml>
