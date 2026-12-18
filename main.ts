@@ -38,6 +38,7 @@ input.onButtonPressed(Button.A, function () {
         `)
 })
 input.onGesture(Gesture.Shake, function () {
+    music.setVolume(30)
     music.play(music.stringPlayable("C C5 A E - - - - ", 199), music.PlaybackMode.UntilDone)
     basic.showLeds(`
         # . . . .
